@@ -18,4 +18,6 @@ Next we need to obtain the data for our map. If you don't want to display existi
 At overpass-turbo you need to specify what data you want and the engine will automatically collate it for you. Decide what bicycle infrastructure you need for your map and find the corresponding Openstreetmap tags on this wiki page: https://wiki.openstreetmap.org/wiki/Bicycle
 Then use the overpass-turbo wizard to create .geojson files that you can download. You can either save everything in the one .geojson file (recommended) or generate separate files for each type of bike infrastructure.
 
-3. Go to Mapbox Studio in your account and navigate to the 'tilesets' page.
+3. Go to Mapbox Studio in your account and navigate to the 'tilesets' page. Click 'create new tileset' at the top and upload your .geojson file when prompted by the dialogue box.
+
+4. Navigate to the Mapbox 'styles' page.
